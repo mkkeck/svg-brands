@@ -3,8 +3,7 @@
 Basketball, Table Tennis, Gymnastics and Fitness, Netball, Games Tables,
 Rounders, Badminton.
 
-A brand of Ransome Sporting Goods Group.
-https://www.rsgsport.com/
+A brand of Ransome [Sporting Goods Group](https://www.rsgsport.com/).
 
 
 ## Logo
