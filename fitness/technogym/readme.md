@@ -11,7 +11,7 @@ multicolored,
 dimensions 352×100
 
 <img src="technogym--black.svg" alt="Logo in black" width="300"/><br/>
-`taurus-wellness--black.svg`,
+`technogym--black.svg`,
 single-colored black,
 dimensions 352×100
 
