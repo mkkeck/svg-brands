@@ -2,6 +2,7 @@
 
 World-Leading Wellness Solutions - https://www.therabody.eu/
 
+
 ## Logo
 
 <img src="therabody.svg" alt="Logo in black" width="300"/><br/>
