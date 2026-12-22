@@ -10,7 +10,7 @@ Synca is a premium brand of the fitness and wellness group [Johnson Health Tech]
 <img src="synca-wellness.svg" alt="Logo in black" width="300"/><br/>
 `synca-wellness.svg`,
 single-colored black,
-dimensions 600100
+dimensions 600×100
 
 <img src="synca-wellness--light.svg" alt="Logo in white" width="300"/><br/>
 `synca-wellness--light.svg`,
