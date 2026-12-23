@@ -12,7 +12,7 @@ dimensions 504×100
 
 <img src="tomtom--light.svg" alt="Logo in white" width="300"/><br/>
 `tomtom--light.svg`,
-multicolored for light backgrounds,
+multicolored for dark backgrounds,
 dimensions 504×100
 
 <img src="tomtom--black.svg" alt="Logo in black" width="300"/><br/>
