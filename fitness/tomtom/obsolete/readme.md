@@ -23,6 +23,6 @@ single-colored black,
 dimensions 682×100
 
 <img src="tomtom--white.svg" alt="Logo in white" width="300"/><br/>
-`tomtom-white.svg`,
+`tomtom--white.svg`,
 single-colored white,
 dimensions 682×100
